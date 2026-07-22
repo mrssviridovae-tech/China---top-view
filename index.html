@@ -1,0 +1,349 @@
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>Вид на Китай сверху | Эссе</title>
+  <!-- Подключаем современный шрифт для чистоты линий -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0b0e14;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      color: #e0e2e6;
+      line-height: 1.6;
+      background-image: radial-gradient(circle at 20% 10%, #1e2a32 0%, #0b0e14 80%);
+    }
+
+    .container {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+      background: rgba(18, 22, 28, 0.7);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 3rem;
+      padding: 2.5rem 2.2rem;
+      box-shadow: 0 30px 50px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,215,150,0.1);
+      transition: all 0.3s ease;
+    }
+
+    /* 1. Современный градиентный заголовок с эффектом прозрачности текста */
+    .gradient-heading {
+      font-size: clamp(2.6rem, 10vw, 4.2rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 1.2rem;
+      background: linear-gradient(135deg, #f9d56e 0%, #e8b84b 30%, #c5a04c 60%, #f5e7c8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      position: relative;
+      display: inline-block;
+      filter: drop-shadow(0 4px 8px rgba(0,0,0,0.5));
+      /* эффект прозрачности текста достигается за счет использования background-clip и прозрачного цвета шрифта */
+      text-shadow: 0 0 15px rgba(245, 200, 80, 0.2);
+    }
+
+    .sub-metaphor {
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: #a6b1c2;
+      margin-bottom: 2.2rem;
+      border-left: 4px solid #d4a74a;
+      padding-left: 1.4rem;
+      font-style: italic;
+      background: linear-gradient(90deg, rgba(212,167,74,0.1) 0%, transparent 90%);
+      border-radius: 0 8px 8px 0;
+    }
+
+    /* 2. Карточки навыков с анимацией при наведении (интерпретируем как карточки ключевых образов) */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin: 2.5rem 0 2rem;
+    }
+
+    .skill-card {
+      background: rgba(25, 30, 38, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 215, 140, 0.15);
+      border-radius: 1.8rem;
+      padding: 1.4rem 1.3rem;
+      flex: 1 1 160px;
+      min-width: 130px;
+      transition: all 0.35s cubic-bezier(0.2, 0.9, 0.4, 1);
+      box-shadow: 0 10px 20px -10px rgba(0,0,0,0.6);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      border-color: rgba(232, 184, 75, 0.6);
+      background: rgba(35, 42, 52, 0.8);
+      box-shadow: 0 25px 35px -12px rgba(210, 160, 60, 0.3), 0 0 25px rgba(245, 200, 80, 0.2);
+    }
+
+    .skill-icon {
+      font-size: 1.8rem;
+      filter: drop-shadow(0 4px 6px black);
+    }
+
+    .skill-title {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #f0d78c;
+      letter-spacing: 0.3px;
+    }
+
+    .skill-desc {
+      font-size: 0.8rem;
+      color: #9aa1b0;
+      font-weight: 400;
+    }
+
+    /* 3. Четкая визуальная иерархия с акцентными элементами */
+    .accent-divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 2.2rem 0 1.3rem;
+    }
+    .accent-line {
+      height: 2px;
+      flex: 1;
+      background: linear-gradient(90deg, transparent, #d4a74a, #b58b3c, transparent);
+    }
+    .accent-diamond {
+      width: 10px;
+      height: 10px;
+      background: #e8b84b;
+      transform: rotate(45deg);
+      box-shadow: 0 0 15px #f0b34b;
+    }
+
+    .text-block {
+      margin: 1.8rem 0;
+      font-size: 1rem;
+      color: #cbd0d8;
+    }
+
+    .text-block p {
+      margin-bottom: 1.3rem;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    .highlight {
+      font-weight: 600;
+      color: #fad67c;
+      background: linear-gradient(120deg, rgba(234,179,50,0.15) 0%, rgba(234,179,50,0.05) 80%);
+      padding: 0.1rem 0.4rem;
+      border-radius: 6px;
+    }
+
+    /* 4. Примеры кейсов в выделенных блоках */
+    .case-block {
+      background: rgba(10, 15, 22, 0.7);
+      border: 1px solid rgba(180, 140, 70, 0.35);
+      border-radius: 2rem;
+      padding: 1.6rem 1.8rem;
+      margin: 2rem 0;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 15px 25px -12px rgba(0,0,0,0.8);
+      position: relative;
+    }
+
+    .case-block::before {
+      content: "✧";
+      position: absolute;
+      top: -14px;
+      left: 25px;
+      font-size: 1.6rem;
+      color: #e8b84b;
+      background: #12161e;
+      padding: 0 8px;
+      border-radius: 50%;
+    }
+
+    .case-title {
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #f3d27c;
+      margin-bottom: 0.7rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* 5. Сетка инструментов в виде тегов */
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin: 2.2rem 0 1.2rem;
+      align-items: center;
+    }
+
+    .tag {
+      background: rgba(30, 35, 44, 0.8);
+      border: 1px solid rgba(200, 160, 70, 0.3);
+      padding: 0.5rem 1.2rem;
+      border-radius: 3rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #d8c094;
+      letter-spacing: 0.3px;
+      backdrop-filter: blur(4px);
+      transition: 0.25s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .tag:hover {
+      background: #d4a74a;
+      color: #0b0e14;
+      border-color: #f5e2a9;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 14px -8px #e8b84b;
+      font-weight: 600;
+      cursor: default;
+    }
+
+    /* 6. Адаптивный дизайн */
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.8rem 1.3rem;
+        border-radius: 2rem;
+      }
+      .skills-grid {
+        flex-direction: column;
+        gap: 0.9rem;
+      }
+      .skill-card {
+        flex: 1 1 auto;
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+      }
+      .case-block {
+        padding: 1.4rem 1.2rem;
+      }
+      .gradient-heading {
+        font-size: 2.3rem;
+      }
+    }
+
+    /* Философская концовка */
+    .final-quote {
+      margin-top: 2.4rem;
+      font-weight: 500;
+      font-size: 1.1rem;
+      color: #cfbba0;
+      text-align: right;
+      border-top: 1px dashed rgba(200, 160, 70, 0.4);
+      padding-top: 1.8rem;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Градиентный заголовок с прозрачностью -->
+    <h1 class="gradient-heading">Китай: вид сверху</h1>
+    <div class="sub-metaphor">
+      чтение древней книги, где каждая складка рельефа — строка, а изгиб реки — иероглиф
+    </div>
+
+    <!-- Карточки навыков (метафоры ландшафта) с анимацией -->
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="skill-icon">🏔️</span>
+        <span class="skill-title">Текстура запада</span>
+        <span class="skill-desc">Складки Тибета и Памира</span>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">🌊</span>
+        <span class="skill-title">Движение воды</span>
+        <span class="skill-desc">Хуанхэ и Янцзы</span>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">🌾</span>
+        <span class="skill-title">Изумруд террас</span>
+        <span class="skill-desc">Зеркала рисовых полей</span>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">🐉</span>
+        <span class="skill-title">Геометрия границ</span>
+        <span class="skill-desc">Великая стена – дракон</span>
+      </div>
+    </div>
+
+    <!-- Визуальная иерархия с акцентами -->
+    <div class="accent-divider">
+      <span class="accent-line"></span>
+      <span class="accent-diamond"></span>
+      <span class="accent-line"></span>
+    </div>
+
+    <div class="text-block">
+      <p><span class="highlight">Первое, что бросается в глаза — текстура.</span> Западная часть карты будто смята рукой великана, бросившего каменные складки Тибета и Памира. Здесь царствуют коричневый и охристый цвета, глубокие черные тени ущелий и ослепительная белизна ледников. Отсюда, с «Крыши мира», начинается движение.</p>
+      
+      <p><span class="highlight">Движение — это вода,</span> и с высоты она выглядит как кровеносная система. Желтая река, Хуанхэ, петляет по лессовому плато, неся миллиарды тонн взвеси. Она действительно желтая, цвета плодородного ила и песка пустыни Гоби. А южнее, параллельно ей, течет Янцзы — глубокая, синяя артерия, прорезавшая ущелья и расплескавшаяся сетью озер.</p>
+    </div>
+
+    <!-- Примеры кейсов в выделенных блоках (восточные террасы и побережье) -->
+    <div class="case-block">
+      <div class="case-title">🌏 Кейс: Восточная мозаика</div>
+      <p style="color: #bcc3ce; margin-bottom: 0.4rem;">На востоке монохромность гор сменяется изумрудной мозаикой рисовых террас. Сверху это похоже на осколки гигантского зеркала, разбросанные по склонам холмов. Каждый террасный уступ — это рукотворное чудо, отражающее небо.</p>
+      <p style="color: #bcc3ce;">Линия побережья очерчена резким контрастом: коричневая дымка над промышленными гигантами уступает место бескрайнему, стальному простору Тихого океана, по которому, словно нити, тянутся маршруты судов.</p>
+    </div>
+
+    <div class="case-block">
+      <div class="case-title">📐 Кейс: Геометрия пустоты</div>
+      <p style="color: #bcc3ce;">Резкая, почти немыслимая граница между Великой Китайской равниной и пустотой. Густая сеть городов, дорог и полей обрывается внезапно, упираясь в вертикальную стену гор. Знаменитая Великая стена — тончайший шрам, дракон, ползущий по гребням хребтов.</p>
+    </div>
+
+    <!-- Сетка инструментов в виде тегов (ключевые образы) -->
+    <div class="tag-cloud">
+      <span class="tag">Тибетские складки</span>
+      <span class="tag">Хуанхэ</span>
+      <span class="tag">Янцзы</span>
+      <span class="tag">Рисовые зеркала</span>
+      <span class="tag">Пустыня Гоби</span>
+      <span class="tag">Великая стена</span>
+      <span class="tag">Огни Пекина</span>
+      <span class="tag">Памир</span>
+      <span class="tag">Тихий океан</span>
+    </div>
+
+    <!-- Финальный акцент -->
+    <div class="text-block">
+      <p>Позже, когда солнце уходит за Памир, тени становятся длиннее, и Китай сверху превращается в абстрактную картину. Огни Пекина и Шанхая зажигаются золотыми и рубиновыми созвездиями, но над пустынями и горами сгущается фиолетовая, первозданная тьма.</p>
+    </div>
+
+    <div class="final-quote">
+      ✦ Сверху видно главное: Китай — континент сам в себе, где небесная синева отражается в зеркалах риса, а седая древность гор спорит с пульсирующим светом новых городов.
+    </div>
+  </div>
+</body>
+</html>
